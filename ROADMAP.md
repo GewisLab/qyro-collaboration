@@ -39,5 +39,9 @@
 
 - [x] 标准纯 Python stdlib 闭环内核、G1~G6 门禁、单模型硬隔离红队与 Claude Code/Antigravity/AtomGit CI 适配（`GewisLab/qyro-ascend-loop`）。
 - [x] 清理 `qyro-ascend` 旧 `PrimebotTech/*` 引用并统一双平台 `QyroTech/*` 命名 + 新产物 Git LFS 规则。
-- [ ] T1（轮足/四足变形）资产与模式切换契约接入。
+- [x] **2026-12-27 阶段 Milestone 已合并至 `qyro-ascend/main`**：
+  - **GPU（RTX 5090 冻结 6D 黄金包，零回退 CUDA EP）**：Q1（官方 `model_30000.pt` + 随机初始化 + 4 份官方 ONNX，`91,747 env-steps/s` @ 4096 envs）与 T1（`T1-V2.xml` 14-DoF，`12,878 env-steps/s` @ 4096 envs）全部入库 Git LFS。
+  - **NPU（Ascend 910B `Ascend910_9382` / CANN 9.2.0）**：完成 N3/N4/N5（修复 ACL OM 推理并通过全部 Q1/T1 ONNX → OM 实卡误差门禁 `<= 2.29e-5`；T1 C++/OpenMP 吞吐 `10,110.54 env-steps/s` @ 2304 envs；Q1 真实 20-iter PPO → ONNX → OM 闭环 `8.34e-7`；134 项离线测试通过）。
+  - **下阶段 N6 焦点**：补齐全 NPU 接触/约束求解（`efc_R` 正则化、摩擦锥与 T1 `wheel-spin` 第 500 步稳定性）及 T1 维度泛化 Triton 融合算子。
+- [ ] T1（轮足/四足变形）官方 RL 契约接入（当前 `embodiments/t1.py` 按安全原则保持 `obs_dim=None` 锁止）。
 - [ ] `PrimeSim` / `SG2Dex` / `steerumi` / `GMR` 适配模板实跑验证。
