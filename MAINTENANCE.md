@@ -37,6 +37,7 @@ GitHub 与 AtomGit 的 Issue 不会自动同步，需要分别维护：
 - 非 reset 对账：https://github.com/GewisLab/q1-collaboration/issues/3
 - 性能口径：https://github.com/GewisLab/q1-collaboration/issues/4
 - 工程闭环（Q-Loop）：https://atomgit.com/GewisLab/qyro-ascend-loop （镜像：https://github.com/GewisLab/qyro-ascend-loop）
+- 无 Docker 一键环境（原 `q1-docker`）：https://atomgit.com/GewisLab/qyro-env （镜像：https://github.com/GewisLab/qyro-env）
 - 官方 Ascend 后端讨论（AtomGit）：https://atomgit.com/QyroTech/primebot_rl_mjlab/issues/1
 - 官方 benchmark schema 提案（AtomGit）：https://atomgit.com/QyroTech/primebot_rl_mjlab/issues/2
 - 官方 DevicePlan 提案（GitHub）：https://github.com/QyroTech/qyro_rl_mjlab/issues/1

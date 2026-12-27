@@ -2,7 +2,7 @@
 
 Q1 协作中心：路线图、任务认领、协作者与测试资源支持。
 
-代码与精度证据仍在 [q1-task-bench](https://atomgit.com/GewisLab/q1-task-bench)（镜像：[GitHub](https://github.com/GewisLab/q1-task-bench)）；标准工程闭环与 Skill 内核在 [qyro-ascend-loop](https://atomgit.com/GewisLab/qyro-ascend-loop)（镜像：[GitHub](https://github.com/GewisLab/qyro-ascend-loop)）。本仓库只负责协作，不复制训练代码、模型权重或官方资产。
+代码与精度证据仍在 [q1-task-bench](https://atomgit.com/GewisLab/q1-task-bench)（镜像：[GitHub](https://github.com/GewisLab/q1-task-bench)）；无 Docker 一键环境配置与自检在 [qyro-env](https://atomgit.com/GewisLab/qyro-env)（镜像：[GitHub](https://github.com/GewisLab/qyro-env)，原 `q1-docker`）；标准工程闭环与 Skill 内核在 [qyro-ascend-loop](https://atomgit.com/GewisLab/qyro-ascend-loop)（镜像：[GitHub](https://github.com/GewisLab/qyro-ascend-loop)）。本仓库只负责协作，不复制训练代码、模型权重或官方资产。
 
 - 主仓（提交）：[AtomGit / GewisLab/q1-collaboration](https://atomgit.com/GewisLab/q1-collaboration)
 - 镜像（Issue / Discussion）：[GitHub / GewisLab/q1-collaboration](https://github.com/GewisLab/q1-collaboration)

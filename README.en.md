@@ -2,7 +2,7 @@
 
 Q1 collaboration hub: roadmap, task claims, contributors, and test-resource support.
 
-Code and precision evidence live in [q1-task-bench](https://atomgit.com/GewisLab/q1-task-bench) ([GitHub mirror](https://github.com/GewisLab/q1-task-bench)). The federated engineering loop kernel and skills live in [qyro-ascend-loop](https://atomgit.com/GewisLab/qyro-ascend-loop) ([GitHub mirror](https://github.com/GewisLab/qyro-ascend-loop)). This repository does not duplicate training code, weights, or official assets.
+Code and precision evidence live in [q1-task-bench](https://atomgit.com/GewisLab/q1-task-bench) ([GitHub mirror](https://github.com/GewisLab/q1-task-bench)). No-Docker one-command environment provisioning lives in [qyro-env](https://atomgit.com/GewisLab/qyro-env) ([GitHub mirror](https://github.com/GewisLab/qyro-env), renamed from `q1-docker`). The federated engineering loop kernel and skills live in [qyro-ascend-loop](https://atomgit.com/GewisLab/qyro-ascend-loop) ([GitHub mirror](https://github.com/GewisLab/qyro-ascend-loop)). This repository does not duplicate training code, weights, or official assets.
 
 - Primary repository (commits): [AtomGit / GewisLab/q1-collaboration](https://atomgit.com/GewisLab/q1-collaboration)
 - Mirror (issues and discussion): [GitHub / GewisLab/q1-collaboration](https://github.com/GewisLab/q1-collaboration)
