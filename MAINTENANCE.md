@@ -24,10 +24,11 @@ gh run list --repo GewisLab/q1-collaboration --workflow mirror.yml --limit 3
 
 GitHub 与 AtomGit 的 Issue 不会自动同步，需要分别维护：
 
-- 社区协作者和资源支持：GitHub Issue + 对应 AtomGit Issue；
-- 官方技术讨论：AtomGit `QyroTech/primebot_rl_mjlab`；
+- 社区协作者和资源支持：GitHub Issue + 对应 AtomGit Issue（外部协作者仅需 AtomGit 权限，无须 GitHub 写权限）；
+- 工程闭环与门禁内核：`GewisLab/qyro-ascend-loop`（纯 Python stdlib，本地 Hook 与 AtomGit CI 共用，大文件同仓走 Git LFS）；
+- 官方技术讨论：AtomGit `QyroTech/primebot_rl_mjlab` 与 GitHub `QyroTech/qyro_rl_mjlab`；
 - 实现代码：`GewisLab/q1-task-bench`；
-- PR 先确认上游意愿，再按小模块提交。
+- PR 先确认上游意愿，再由 Maintainer 控制面按临时 fork 逐字节对齐提交。
 
 当前公开入口：
 
@@ -35,8 +36,11 @@ GitHub 与 AtomGit 的 Issue 不会自动同步，需要分别维护：
 - 输入契约任务：https://github.com/GewisLab/q1-collaboration/issues/2
 - 非 reset 对账：https://github.com/GewisLab/q1-collaboration/issues/3
 - 性能口径：https://github.com/GewisLab/q1-collaboration/issues/4
-- 官方 Ascend 后端讨论：https://atomgit.com/QyroTech/primebot_rl_mjlab/issues/1
-- 官方 benchmark schema 提案：https://atomgit.com/QyroTech/primebot_rl_mjlab/issues/2
+- 工程闭环（Q-Loop）：https://atomgit.com/GewisLab/qyro-ascend-loop （镜像：https://github.com/GewisLab/qyro-ascend-loop）
+- 官方 Ascend 后端讨论（AtomGit）：https://atomgit.com/QyroTech/primebot_rl_mjlab/issues/1
+- 官方 benchmark schema 提案（AtomGit）：https://atomgit.com/QyroTech/primebot_rl_mjlab/issues/2
+- 官方 DevicePlan 提案（GitHub）：https://github.com/QyroTech/qyro_rl_mjlab/issues/1
+- 官方中立契约包 PR（GitHub）：https://github.com/QyroTech/qyro_rl_mjlab/pull/2
 
 ## 发布边界
 

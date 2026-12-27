@@ -2,7 +2,7 @@
 
 Q1 协作中心：路线图、任务认领、协作者与测试资源支持。
 
-代码与精度证据仍在 [q1-task-bench](https://github.com/GewisLab/q1-task-bench)。本仓库只负责协作，不复制训练代码、模型权重或官方资产。
+代码与精度证据仍在 [q1-task-bench](https://atomgit.com/GewisLab/q1-task-bench)（镜像：[GitHub](https://github.com/GewisLab/q1-task-bench)）；标准工程闭环与 Skill 内核在 [qyro-ascend-loop](https://atomgit.com/GewisLab/qyro-ascend-loop)（镜像：[GitHub](https://github.com/GewisLab/qyro-ascend-loop)）。本仓库只负责协作，不复制训练代码、模型权重或官方资产。
 
 - 主仓（提交）：[AtomGit / GewisLab/q1-collaboration](https://atomgit.com/GewisLab/q1-collaboration)
 - 镜像（Issue / Discussion）：[GitHub / GewisLab/q1-collaboration](https://github.com/GewisLab/q1-collaboration)
@@ -35,8 +35,8 @@ Q1 协作中心：路线图、任务认领、协作者与测试资源支持。
 ## 如何参与
 
 1. 先开 Issue，描述问题、复现步骤、环境与预期结果。
-2. 小改动通过 PR 合入；AtomGit 是代码主仓，GitHub 用于公开讨论和镜像。
-3. 精度结论必须附版本、输入、命令和原始日志。
+2. 小改动通过 PR 合入；**AtomGit 是唯一代码主仓与状态总线**（Windows / 纯 CPU / 纯 GPU / 纯 NPU 协作者仅需 AtomGit 权限，通过 `qyro-ascend-loop` 按能力自动接力）；GitHub 用于公开讨论和单向镜像。
+3. 精度结论必须附版本、输入、命令和原始日志；重要二进制证据（`.npz`/`.pt`/`.onnx`/`.om`/`.mp4`）统一在同仓走 **Git LFS**。
 4. 不在公开 Issue 中分享 API key、token 或账号密码。
 5. 机构算力或赞助请通过正式合作渠道沟通。
 

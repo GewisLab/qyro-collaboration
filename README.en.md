@@ -2,7 +2,7 @@
 
 Q1 collaboration hub: roadmap, task claims, contributors, and test-resource support.
 
-Code and precision evidence live in [q1-task-bench](https://github.com/GewisLab/q1-task-bench). This repository does not duplicate training code, weights, or official assets.
+Code and precision evidence live in [q1-task-bench](https://atomgit.com/GewisLab/q1-task-bench) ([GitHub mirror](https://github.com/GewisLab/q1-task-bench)). The federated engineering loop kernel and skills live in [qyro-ascend-loop](https://atomgit.com/GewisLab/qyro-ascend-loop) ([GitHub mirror](https://github.com/GewisLab/qyro-ascend-loop)). This repository does not duplicate training code, weights, or official assets.
 
 - Primary repository (commits): [AtomGit / GewisLab/q1-collaboration](https://atomgit.com/GewisLab/q1-collaboration)
 - Mirror (issues and discussion): [GitHub / GewisLab/q1-collaboration](https://github.com/GewisLab/q1-collaboration)
@@ -28,7 +28,7 @@ Operator results are not full NPU physics. Warp CPU replay is not NPU dynamics. 
 | Paired GPU/NPU evaluation with identical checkpoints and actions | GPU + NPU | Needs resources |
 | Small upstream PRs for device abstraction, benchmark schema, and parity tools | Upstream | Discussion |
 
-Open an issue with the task, available time, and required hardware. Code review, reproduction, and documentation are equally welcome.
+Open an issue with the task, available time, and required hardware. External contributors (Windows / CPU / pure GPU / pure NPU) only need AtomGit access — PRs relay across hardware tiers via `qyro-ascend-loop`, with important binary artifacts tracked in-repo via Git LFS. Code review, reproduction, and documentation are equally welcome.
 
 ## Collaboration and support
 
