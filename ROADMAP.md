@@ -38,6 +38,6 @@
 ## 阶段五（横向扩展）：联邦式 Q-Loop 与启元全栈（Q1 / T1 / 世界模型 / VLA）
 
 - [x] 标准纯 Python stdlib 闭环内核、G1~G6 门禁、单模型硬隔离红队与 Claude Code/Antigravity/AtomGit CI 适配（`GewisLab/qyro-ascend-loop`）。
-- [x] 清理 `q1-task-bench` 旧 `PrimebotTech/*` 引用并统一双平台 `QyroTech/*` 命名 + 新产物 Git LFS 规则。
+- [x] 清理 `qyro-ascend` 旧 `PrimebotTech/*` 引用并统一双平台 `QyroTech/*` 命名 + 新产物 Git LFS 规则。
 - [ ] T1（轮足/四足变形）资产与模式切换契约接入。
 - [ ] `PrimeSim` / `SG2Dex` / `steerumi` / `GMR` 适配模板实跑验证。

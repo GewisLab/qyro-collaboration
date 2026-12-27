@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: mirror-from-atomgit-q1-collaboration
+  group: mirror-from-atomgit-qyro-collaboration
   cancel-in-progress: false
 
 jobs:
@@ -19,10 +19,11 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          lfs: true
       - name: Fetch AtomGit primary
         run: |
           git remote remove atomgit 2>/dev/null || true
-          git remote add atomgit https://atomgit.com/GewisLab/q1-collaboration.git
+          git remote add atomgit https://atomgit.com/GewisLab/qyro-collaboration.git
           git fetch --no-tags atomgit "+refs/heads/main:refs/remotes/atomgit/main"
           git fetch --no-tags origin "main:refs/remotes/origin/main"
       - name: Build English-default mirror tree
